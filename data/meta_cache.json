@@ -4362,5 +4362,69 @@
 "https://www.museum-lichtspiele.de/detail/130276/I_Play_Rocky": {
 "image": "https://cineprog.de/images/MJpics/headslider/130/130276.jpg?v=1789784350",
 "description": "Museum Lichtspiele - Lilienstrasse 2, 81669 München: I Play Rocky | Aktuelles Kinoprogramm, Kino, Film- und Kino-Infos, Online-Tickets, News, Events und vieles mehr..."
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/helene-weigel-revolutionarin-im-rampenlicht.json?id=helene-weigel-revolutionarin-im-rampenlicht": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/helene-weigel-revolutionarin-im-rampenlicht.json?id=helene-weigel-revolutionarin-im-rampenlicht",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/la-bola-negra.json?id=la-bola-negra": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/la-bola-negra.json?id=la-bola-negra",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/lieblingsmenschen.json?id=lieblingsmenschen": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/lieblingsmenschen.json?id=lieblingsmenschen",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/nur-fur-verruckte.json?id=nur-fur-verruckte": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/nur-fur-verruckte.json?id=nur-fur-verruckte",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/sneak-preview.json?id=sneak-preview": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/sneak-preview.json?id=sneak-preview",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/wiener-blues-the-loneliest-man-in-town.json?id=wiener-blues-the-loneliest-man-in-town": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/wiener-blues-the-loneliest-man-in-town.json?id=wiener-blues-the-loneliest-man-in-town",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/wild-horse-nine.json?id=wild-horse-nine": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/filme/wild-horse-nine.json?id=wild-horse-nine",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026": {
+"image": "https://www.city-kinos.de/_next/data/l2IOS7-y0ZNyAwHRs-Vkt/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026",
+"description": null
+},
+"https://www.city-kinos.de/filme/helene-weigel-revolutionarin-im-rampenlicht": {
+"image": "https://www.city-kinos.de/filme/helene-weigel-revolutionarin-im-rampenlicht",
+"description": null
+},
+"https://www.city-kinos.de/filme/nur-fur-verruckte": {
+"image": "https://www.city-kinos.de/filme/nur-fur-verruckte",
+"description": null
+},
+"https://www.city-kinos.de/filme?sort=Popularity&date=2026-11-25&tab=daily&sessionsExpanded=&film=la-bola-negra": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/SZfkHAvlTKBr0uwUtYdj6/24decd92e6067e9391203008245cd0c5/Open_Graph_Images_2.jpg",
+"description": "Finde Spielzeiten und Tickets für alle Filme, Specials und Highlights im Programm der City Kinos München."
+},
+"https://www.gasteig.de/veranstaltungen/beethoven-mozart-71112/": {
+"image": "https://www.gasteig.de/imgs/Symphonieorchester-des-BR-Leitung-Manfred-HoneckcTodd-Rosenberg.jpg",
+"description": "Das Requiem von Wolfgang Amadeus Mozart, seine letzte, von zahlreichen Mythen und Legenden umrankte Komposition, ist eine der ergreifendsten Vertonungen der lateinischen Totenmesse. Nur etwa zwei Drittel des Requiems stammen tatsächlich aus Mozarts Feder: Nach acht Takten im „Lacrimosa“ bricht die Komposition abrupt ab. Seit vielen Jahren lässt dieses unvollendete Werk den Dirigenten Manfred Honec"
+},
+"https://www.muenchner-kammerspiele.de/de/programm/42857-anna-mascha-und-julia": {
+"image": "https://www.muenchner-kammerspiele.de/images/MK_Anna_Mascha_und_Julia_Foto_Judith_Buss_MG1_8636_1_zugeschnitten.jpg?w=2000",
+"description": "Anna, Mascha und Julia // (K)ein Stück von Tschechow // Jahrgangsinszenierung der Otto Falckenberg Schule // Therese-Giehse-Halle // „Wenn du im ersten Akt eine Pistole platzierst, dann muss im dritten Akt ein Schuss fallen“, diesen Rat gab Anton Tschechow einmal einem Schriftstellerkollegen. Tatsächlich bringt sich in den Stücken Tschechows häufig eine der Figuren um, oder versucht, jemand andere"
+},
+"https://www.muenchner-kammerspiele.de/de/programm/42864-fraulein-else": {
+"image": "https://www.muenchner-kammerspiele.de/images/L1774803_FF_2.jpg?w=2000",
+"description": "Fräulein Else // Frei nach Arthur Schnitzler // von Leonie Böhm und Julia Riedler // Schauspielhaus // Die junge Else T., Tochter aus gutem Hause, ist zur Sommerfrische in einem noblen Kurort. Sie vertreibt sich die Zeit mit Tennis, Bergwanderungen und edlen Dinners – bis ein Expressbrief aus Wien alles ändert. Ihre Mutter schreibt, flehend. Else soll, nein, muss die maroden Finanzen ihres Vaters "
+},
+"https://www.muenchner-kammerspiele.de/de/programm/43226-2x241-titel-doppelt-so-gut-wie-martin-kippenberger": {
+"image": "https://www.muenchner-kammerspiele.de/images/Kammerspiele_Werkraum_2x241Titel_Vorab_3_ZU.jpg?w=2000",
+"description": "2x241 Titel doppelt so gut wie Martin Kippenberger // Jeder Zeit die Kunst, die sie verdient: Ein Abend zwischen Twitter-Ästhetik und Untergangsvision // Von Frankfurter Hauptschule // Werkraum // Im Werkraum treffen Politik, Pop und Provokation aufeinander: Mit ihrem ersten Theaterstück „2×241 Titel doppelt so gut wie Martin Kippenberger“ liefert das Künstler*innenkollektiv Frankfurter Hauptschul"
+},
+"https://www.muenchner-kammerspiele.de/de/programm/55756-mannlichkeit-zum-thema-machen": {
+"image": "https://www.muenchner-kammerspiele.de/de/programm/55756-mannlichkeit-zum-thema-machen",
+"description": "Männlichkeit zum Thema machen // Praktische Methoden für die Arbeit an der Schule // Kostenloser Workshop für Lehrkräfte // Habibi Kiosk  // Was bedeutet es heute, ein Junge oder ein Mann zu sein? Welche Vorstellungen von Männlichkeit begegnen Jungen in ihrem Alltag und wie beeinflussen diese ihr Selbstbild, ihre Beziehungen und ihr Verhalten? Welche Rolle spielen dabei Social Media und Online-Com"
 }
 }
