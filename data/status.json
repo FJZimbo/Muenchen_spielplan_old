@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25T14:21:47+00:00",
+ "generated_at": "2026-11-26T13:58:35+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 12,
-     "cards": 12,
+     "anchors": 10,
+     "cards": 10,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 12
+     "events": 10
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-11&cHash=50e34a17963e7f2baea7a1e33d4934de",
      "context": null,
-     "anchors": 12,
-     "cards": 12,
+     "anchors": 10,
+     "cards": 10,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 12
+     "events": 10
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
@@ -65,10 +65,10 @@
      "anchors": 6,
      "cards": 4,
      "no_date": 0,
-     "no_time": 2,
+     "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 2
+     "events": 3
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-03&cHash=7aafe429a7e179302c617e6a2bda6250",
@@ -115,11 +115,11 @@
      "events": 2
     }
    ],
-   "count": 160,
-   "seconds": 35.3,
+   "count": 159,
+   "seconds": 35.6,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
    "last": "2027-06-19",
    "sold_out": 18,
    "with_image": 0
@@ -141,22 +141,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 368,
-     "cards": 368,
+     "anchors": 398,
+     "cards": 398,
      "no_date": 4,
-     "no_time": 36,
+     "no_time": 38,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 328
+     "events": 356
     }
    ],
-   "count": 158,
-   "seconds": 12.7,
+   "count": 168,
+   "seconds": 12.3,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
-   "last": "2027-11-17",
-   "sold_out": 5,
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
+   "last": "2027-12-15",
+   "sold_out": 4,
    "with_image": 0
   },
   "volkstheater": {
@@ -176,9 +176,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 106,
-     "cards": 105,
-     "no_date": 102,
+     "anchors": 105,
+     "cards": 104,
+     "no_date": 101,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -186,11 +186,11 @@
     }
    ],
    "count": 2,
-   "seconds": 8.5,
+   "seconds": 9.1,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
-   "last": "2026-11-25",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
+   "last": "2026-11-26",
    "sold_out": 0,
    "with_image": 0
   },
@@ -223,27 +223,17 @@
     },
     {
      "url": "https://www.deutsches-theater.de/programm/",
-     "show_links": 116
-    },
-    {
-     "url": "https://www.deutsches-theater.de/das-az-sofa/",
-     "mode": "dates",
-     "dates": 1
+     "show_links": 120
     },
     {
      "url": "https://www.deutsches-theater.de/der-geist-der-weihnacht/",
      "mode": "range+weekly",
-     "dates": 7
+     "dates": 6
     },
     {
-     "url": "https://www.deutsches-theater.de/der-muenchner-live-zusatzshow/",
+     "url": "https://www.deutsches-theater.de/das-ratschkartell-26-11-2026/",
      "mode": "dates",
-     "dates": 2
-    },
-    {
-     "url": "https://www.deutsches-theater.de/das-ratschkartell/",
-     "mode": "dates",
-     "dates": 5
+     "dates": 1
     },
     {
      "url": "https://www.deutsches-theater.de/muenchner-jazzsalon-john-coltrane/",
@@ -396,6 +386,11 @@
      "dates": 1
     },
     {
+     "url": "https://www.deutsches-theater.de/das-ratschkartell-23-02-2027/",
+     "mode": "dates",
+     "dates": 1
+    },
+    {
      "url": "https://www.deutsches-theater.de/blue-man-group/",
      "mode": "range+weekly",
      "dates": 15
@@ -483,7 +478,7 @@
     {
      "url": "https://www.deutsches-theater.de/der-muenchner-live-tour-2027/",
      "mode": "dates",
-     "dates": 2
+     "dates": 1
     },
     {
      "url": "https://www.deutsches-theater.de/one-night-stand/",
@@ -517,6 +512,11 @@
     },
     {
      "url": "https://www.deutsches-theater.de/sisters-in-crime/",
+     "mode": "dates",
+     "dates": 1
+    },
+    {
+     "url": "https://www.deutsches-theater.de/sky-du-mont/",
      "mode": "dates",
      "dates": 1
     },
@@ -557,7 +557,7 @@
     {
      "url": "https://www.deutsches-theater.de/der-geist-der-weihnacht/",
      "mode": "range+weekly",
-     "dates": 7
+     "dates": 6
     },
     {
      "url": "https://www.deutsches-theater.de/alexander-klaws-a-very-special-musical-christmas/",
@@ -575,14 +575,14 @@
      "dates": 12
     }
    ],
-   "count": 224,
-   "seconds": 355.9,
+   "count": 219,
+   "seconds": 380.6,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
-   "last": "2027-11-23",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
+   "last": "2027-05-02",
    "sold_out": 0,
-   "with_image": 224
+   "with_image": 219
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -601,23 +601,23 @@
     {
      "url": "https://www.gasteig.de/veranstaltungen/?room=isarphilharmonie",
      "context": null,
-     "anchors": 72,
-     "cards": 72,
+     "anchors": 24,
+     "cards": 24,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "gasteig\\.de/veranstaltungen/([a-z0-9][a-z0-9-]*)/?$",
-     "events": 72
+     "events": 24
     }
    ],
-   "count": 72,
-   "seconds": 9.6,
+   "count": 24,
+   "seconds": 8.4,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
-   "last": "2027-01-29",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
+   "last": "2026-12-18",
    "sold_out": 0,
-   "with_image": 72
+   "with_image": 24
   },
   "bayerische-staatsoper": {
    "name": "Bayerische Staatsoper",
@@ -639,7 +639,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.2,
+   "seconds": 2.5,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -669,34 +669,34 @@
     {
      "url": "https://www.museum-lichtspiele.de/programm?filter=all",
      "context": null,
-     "film_links": 62,
-     "blocks": 31,
-     "screenings": 304,
+     "film_links": 58,
+     "blocks": 29,
+     "screenings": 276,
      "undated_times": 0,
-     "events": 304
+     "events": 276
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 25,
-     "blocks": 24,
+     "film_links": 22,
+     "blocks": 21,
      "screenings": 9,
-     "undated_times": 9,
+     "undated_times": 11,
      "events": 9
     },
     {
      "json_payloads": 4,
-     "json_events": 152
+     "json_events": 138
     }
    ],
-   "count": 206,
-   "seconds": 17.1,
+   "count": 178,
+   "seconds": 17.2,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
    "last": "2027-01-09",
    "sold_out": 0,
-   "with_image": 206
+   "with_image": 178
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -713,27 +713,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-11-25&tab=daily&sessionsExpanded=&film=la-bola-negra",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-11-26&tab=daily&sessionsExpanded=&film=wild-horse-nine",
      "context": null,
-     "film_links": 34,
-     "blocks": 16,
-     "screenings": 10,
-     "undated_times": 2,
-     "events": 10
+     "film_links": 25,
+     "blocks": 13,
+     "screenings": 12,
+     "undated_times": 0,
+     "events": 12
     },
     {
-     "json_payloads": 10,
-     "json_events": 243
+     "json_payloads": 8,
+     "json_events": 227
     }
    ],
-   "count": 167,
-   "seconds": 11.8,
+   "count": 145,
+   "seconds": 8.1,
    "ok": true,
-   "last_success": "2026-11-25T15:14+01:00",
-   "first": "2026-11-25",
+   "last_success": "2026-11-26T14:50+01:00",
+   "first": "2026-11-26",
    "last": "2027-01-02",
    "sold_out": 0,
-   "with_image": 90
+   "with_image": 87
   }
  }
 }
