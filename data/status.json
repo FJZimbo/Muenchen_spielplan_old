@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:30:26+00:00",
+ "generated_at": "2026-12-05T13:22:18+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 68,
-     "cards": 68,
+     "anchors": 66,
+     "cards": 66,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 67
+     "events": 65
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 68,
-     "cards": 68,
+     "anchors": 66,
+     "cards": 66,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 67
+     "events": 65
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
@@ -104,13 +104,13 @@
      "events": 2
     }
    ],
-   "count": 144,
-   "seconds": 45.7,
+   "count": 142,
+   "seconds": 31.3,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2027-06-19",
-   "sold_out": 17,
+   "sold_out": 18,
    "with_image": 0
   },
   "kammerspiele": {
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 372,
-     "cards": 372,
+     "anchors": 366,
+     "cards": 366,
      "no_date": 6,
      "no_time": 40,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 326
+     "events": 320
     }
    ],
-   "count": 163,
-   "seconds": 13.5,
+   "count": 160,
+   "seconds": 12.9,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2027-12-15",
-   "sold_out": 6,
+   "sold_out": 5,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,21 +165,21 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 131,
-     "cards": 128,
-     "no_date": 127,
+     "anchors": 132,
+     "cards": 131,
+     "no_date": 129,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
-     "events": 1
+     "events": 2
     }
    ],
-   "count": 1,
-   "seconds": 9.2,
+   "count": 2,
+   "seconds": 8.7,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
-   "last": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
+   "last": "2026-12-06",
    "sold_out": 0,
    "with_image": 0
   },
@@ -217,7 +217,7 @@
     {
      "url": "https://www.deutsches-theater.de/drei-haselnuesse-fuer-aschenbroedel/",
      "mode": "range+weekly",
-     "dates": 13
+     "dates": 12
     },
     {
      "url": "https://www.deutsches-theater.de/alexander-klaws-a-very-special-musical-christmas/",
@@ -554,14 +554,14 @@
      "dates": 12
     }
    ],
-   "count": 210,
-   "seconds": 392.0,
+   "count": 209,
+   "seconds": 356.9,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2027-05-02",
    "sold_out": 0,
-   "with_image": 210
+   "with_image": 209
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -590,10 +590,10 @@
     }
    ],
    "count": 24,
-   "seconds": 8.3,
+   "seconds": 7.6,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2026-12-23",
    "sold_out": 0,
    "with_image": 24
@@ -618,7 +618,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.6,
+   "seconds": 2.4,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -650,32 +650,32 @@
      "context": null,
      "film_links": 54,
      "blocks": 27,
-     "screenings": 242,
+     "screenings": 204,
      "undated_times": 0,
-     "events": 242
+     "events": 204
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 29,
-     "blocks": 28,
+     "film_links": 27,
+     "blocks": 26,
      "screenings": 8,
-     "undated_times": 16,
+     "undated_times": 14,
      "events": 8
     },
     {
      "json_payloads": 4,
-     "json_events": 121
+     "json_events": 102
     }
    ],
-   "count": 161,
-   "seconds": 17.0,
+   "count": 144,
+   "seconds": 16.8,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2027-01-09",
    "sold_out": 0,
-   "with_image": 161
+   "with_image": 144
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -692,27 +692,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-04&tab=daily&sessionsExpanded=&film=la-bola-negra",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-05&tab=daily&sessionsExpanded=&film=la-bola-negra",
      "context": null,
-     "film_links": 28,
-     "blocks": 14,
-     "screenings": 14,
-     "undated_times": 1,
-     "events": 14
+     "film_links": 31,
+     "blocks": 15,
+     "screenings": 12,
+     "undated_times": 0,
+     "events": 12
     },
     {
      "json_payloads": 13,
-     "json_events": 200
+     "json_events": 191
     }
    ],
-   "count": 136,
-   "seconds": 9.2,
+   "count": 138,
+   "seconds": 7.1,
    "ok": true,
-   "last_success": "2026-12-04T06:22+01:00",
-   "first": "2026-12-04",
+   "last_success": "2026-12-05T14:14+01:00",
+   "first": "2026-12-05",
    "last": "2027-02-04",
    "sold_out": 0,
-   "with_image": 76
+   "with_image": 61
   }
  }
 }

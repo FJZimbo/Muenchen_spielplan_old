@@ -5010,5 +5010,57 @@
 "https://www.muenchner-kammerspiele.de/de/programm/51936-cosmo?activity=51937": {
 "image": "https://www.muenchner-kammerspiele.de/images/260824_COSMO_Visual_final.png?w=2000",
 "description": "Cosmo // Ein Stück mit Musik, Geistern und Gossip // Von Christiane Huber und dem Ictus Ensemble // Werkraum // Die Münchner Altstadt in den frühen 1970er Jahren: Eine fiktive Diskothek am Platzl ist Treffpunkt junger Jüdinnen*Juden der zweiten Generation nach der Shoah. // Arbeiten, Lieben, Streiten – Alltägliches eingebettet in ein vibrierendes Nachleben. // München, vordergründig Deutschlands f"
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/from-inside-out.json?id=from-inside-out": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/from-inside-out.json?id=from-inside-out",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/la-bola-negra.json?id=la-bola-negra": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/la-bola-negra.json?id=la-bola-negra",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/lieblingsmenschen.json?id=lieblingsmenschen": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/lieblingsmenschen.json?id=lieblingsmenschen",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/silent-night-deadly-night84.json?id=silent-night-deadly-night84": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/silent-night-deadly-night84.json?id=silent-night-deadly-night84",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/wild-horse-nine.json?id=wild-horse-nine": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/wild-horse-nine.json?id=wild-horse-nine",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/you-can-see-everything.json?id=you-can-see-everything": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/filme/you-can-see-everything.json?id=you-can-see-everything",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/fantasy-filmfest-white-nights.json?id=fantasy-filmfest-white-nights": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/fantasy-filmfest-white-nights.json?id=fantasy-filmfest-white-nights",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/queer-mixtape-kurzfilmtag-2026.json?id=queer-mixtape-kurzfilmtag-2026": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/queer-mixtape-kurzfilmtag-2026.json?id=queer-mixtape-kurzfilmtag-2026",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/silvester-previews-im-city-kino.json?id=silvester-previews-im-city-kino": {
+"image": "https://www.city-kinos.de/_next/data/w07uM63exfKT1SvqhR3Yd/de/specials/silvester-previews-im-city-kino.json?id=silvester-previews-im-city-kino",
+"description": null
+},
+"https://www.city-kinos.de/filme/silent-night-deadly-night84": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/attbOr3CUkBe85Xdl/bc681e3ef388dd3ce0eed562527b13ea/Silent_Night__Deadly_Night",
+"description": "Er weiß, wenn du unartig warst"
+},
+"https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-05&tab=daily&sessionsExpanded=&film=la-bola-negra": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/SZfkHAvlTKBr0uwUtYdj6/24decd92e6067e9391203008245cd0c5/Open_Graph_Images_2.jpg",
+"description": "Finde Spielzeiten und Tickets für alle Filme, Specials und Highlights im Programm der City Kinos München."
+},
+"https://www.muenchner-volkstheater.de/programm/extra/dominik-eulberg": {
+"image": "https://www.muenchner-volkstheater.de/sites/default/files/styles/page_16_9/public/event/main-image/2026-09/Dominik%20Eulberg%20Bild.jpg?h=5cdfc0f3&itok=2rQfDblm",
+"description": null
 }
 }
