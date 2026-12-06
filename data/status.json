@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:22:18+00:00",
+ "generated_at": "2026-12-06T13:28:35+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 66,
-     "cards": 66,
+     "anchors": 62,
+     "cards": 62,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 65
+     "events": 61
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 66,
-     "cards": 66,
+     "anchors": 62,
+     "cards": 62,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 65
+     "events": 61
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
@@ -104,13 +104,13 @@
      "events": 2
     }
    ],
-   "count": 142,
-   "seconds": 31.3,
+   "count": 138,
+   "seconds": 31.8,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
    "last": "2027-06-19",
-   "sold_out": 18,
+   "sold_out": 17,
    "with_image": 0
   },
   "kammerspiele": {
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 366,
-     "cards": 366,
+     "anchors": 360,
+     "cards": 360,
      "no_date": 6,
      "no_time": 40,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 320
+     "events": 314
     }
    ],
-   "count": 160,
-   "seconds": 12.9,
+   "count": 157,
+   "seconds": 12.5,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
    "last": "2027-12-15",
-   "sold_out": 5,
+   "sold_out": 4,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,9 +165,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 132,
-     "cards": 131,
-     "no_date": 129,
+     "anchors": 131,
+     "cards": 130,
+     "no_date": 128,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -175,11 +175,11 @@
     }
    ],
    "count": 2,
-   "seconds": 8.7,
+   "seconds": 9.1,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
-   "last": "2026-12-06",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
+   "last": "2026-12-07",
    "sold_out": 0,
    "with_image": 0
   },
@@ -217,7 +217,7 @@
     {
      "url": "https://www.deutsches-theater.de/drei-haselnuesse-fuer-aschenbroedel/",
      "mode": "range+weekly",
-     "dates": 12
+     "dates": 10
     },
     {
      "url": "https://www.deutsches-theater.de/alexander-klaws-a-very-special-musical-christmas/",
@@ -554,14 +554,14 @@
      "dates": 12
     }
    ],
-   "count": 209,
-   "seconds": 356.9,
+   "count": 207,
+   "seconds": 356.6,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
    "last": "2027-05-02",
    "sold_out": 0,
-   "with_image": 209
+   "with_image": 207
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -580,23 +580,23 @@
     {
      "url": "https://www.gasteig.de/veranstaltungen/?room=isarphilharmonie",
      "context": null,
-     "anchors": 24,
-     "cards": 24,
+     "anchors": 72,
+     "cards": 72,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "gasteig\\.de/veranstaltungen/([a-z0-9][a-z0-9-]*)/?$",
-     "events": 24
+     "events": 72
     }
    ],
-   "count": 24,
-   "seconds": 7.6,
+   "count": 72,
+   "seconds": 9.2,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
-   "last": "2026-12-23",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
+   "last": "2027-02-10",
    "sold_out": 0,
-   "with_image": 24
+   "with_image": 72
   },
   "bayerische-staatsoper": {
    "name": "Bayerische Staatsoper",
@@ -648,34 +648,34 @@
     {
      "url": "https://www.museum-lichtspiele.de/programm?filter=all",
      "context": null,
-     "film_links": 54,
-     "blocks": 27,
-     "screenings": 204,
+     "film_links": 48,
+     "blocks": 24,
+     "screenings": 158,
      "undated_times": 0,
-     "events": 204
+     "events": 158
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 27,
-     "blocks": 26,
+     "film_links": 25,
+     "blocks": 24,
      "screenings": 8,
-     "undated_times": 14,
+     "undated_times": 10,
      "events": 8
     },
     {
      "json_payloads": 4,
-     "json_events": 102
+     "json_events": 79
     }
    ],
-   "count": 144,
-   "seconds": 16.8,
+   "count": 117,
+   "seconds": 16.2,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
    "last": "2027-01-09",
    "sold_out": 0,
-   "with_image": 144
+   "with_image": 117
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -692,7 +692,7 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-05&tab=daily&sessionsExpanded=&film=la-bola-negra",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-06&tab=daily&sessionsExpanded=&film=la-bola-negra",
      "context": null,
      "film_links": 31,
      "blocks": 15,
@@ -702,17 +702,17 @@
     },
     {
      "json_payloads": 13,
-     "json_events": 191
+     "json_events": 153
     }
    ],
-   "count": 138,
-   "seconds": 7.1,
+   "count": 121,
+   "seconds": 6.8,
    "ok": true,
-   "last_success": "2026-12-05T14:14+01:00",
-   "first": "2026-12-05",
+   "last_success": "2026-12-06T14:21+01:00",
+   "first": "2026-12-06",
    "last": "2027-02-04",
    "sold_out": 0,
-   "with_image": 61
+   "with_image": 53
   }
  }
 }
