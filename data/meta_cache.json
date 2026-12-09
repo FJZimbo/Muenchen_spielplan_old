@@ -5286,5 +5286,65 @@
 "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-08&tab=daily&sessionsExpanded=&film=nur-fur-verruckte": {
 "image": "https://images.ctfassets.net/4mws6uyas4ta/SZfkHAvlTKBr0uwUtYdj6/24decd92e6067e9391203008245cd0c5/Open_Graph_Images_2.jpg",
 "description": "Finde Spielzeiten und Tickets für alle Filme, Specials und Highlights im Programm der City Kinos München."
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/behemoth-stucke-eines-lebens.json?id=behemoth-stucke-eines-lebens": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/behemoth-stucke-eines-lebens.json?id=behemoth-stucke-eines-lebens",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/der-festlander.json?id=der-festlander": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/der-festlander.json?id=der-festlander",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/la-bola-negra.json?id=la-bola-negra": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/la-bola-negra.json?id=la-bola-negra",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/lieblingsmenschen.json?id=lieblingsmenschen": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/lieblingsmenschen.json?id=lieblingsmenschen",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/nur-fur-verruckte.json?id=nur-fur-verruckte": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/nur-fur-verruckte.json?id=nur-fur-verruckte",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/sneak-preview.json?id=sneak-preview": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/sneak-preview.json?id=sneak-preview",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/the-beloved-mein-liebster-mensch.json?id=the-beloved-mein-liebster-mensch": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/the-beloved-mein-liebster-mensch.json?id=the-beloved-mein-liebster-mensch",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/wild-horse-nine.json?id=wild-horse-nine": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/wild-horse-nine.json?id=wild-horse-nine",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/you-can-see-everything.json?id=you-can-see-everything": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/filme/you-can-see-everything.json?id=you-can-see-everything",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/cinefete-munchen-2026.json?id=cinefete-munchen-2026",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/fantasy-filmfest-white-nights.json?id=fantasy-filmfest-white-nights": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/fantasy-filmfest-white-nights.json?id=fantasy-filmfest-white-nights",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/queer-mixtape-kurzfilmtag-2026.json?id=queer-mixtape-kurzfilmtag-2026": {
+"image": "https://www.city-kinos.de/_next/data/pIUUqtJWQuFNNhz2x1fIz/de/specials/queer-mixtape-kurzfilmtag-2026.json?id=queer-mixtape-kurzfilmtag-2026",
+"description": null
+},
+"https://www.city-kinos.de/filme/the-beloved-mein-liebster-mensch": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/attuG47q6Eq3YNR3r/954e8a4855af83ffa5666f072481d3e3/The_Beloved",
+"description": "Vater-Tochter-Zweikampf mit Javier Bardem in der Wüste Marokkos"
+},
+"https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-09&tab=daily&sessionsExpanded=&film=wild-horse-nine": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/SZfkHAvlTKBr0uwUtYdj6/24decd92e6067e9391203008245cd0c5/Open_Graph_Images_2.jpg",
+"description": "Finde Spielzeiten und Tickets für alle Filme, Specials und Highlights im Programm der City Kinos München."
+},
+"https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-erstes-internationales-schlachthoftheater": {
+"image": "https://www.muenchner-volkstheater.de/sites/default/files/styles/page_16_9/public/event/main-image/2026-11/Motiv%20DIE%20R%C3%84UBER%20%28c%29%20prettypukeusa.jpg?h=bbe76884&itok=7xUdCVY9",
+"description": "Aufgrund einer Intrige enterbt der alte Graf Moor seinen Sohn, der daraufhin eine Räuberbande gründet. Schon bald verwischen die Grenzen zwischen Protest und willkürlicher Gewalt."
 }
 }
