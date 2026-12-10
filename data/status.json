@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:00:07+00:00",
+ "generated_at": "2026-12-10T19:41:28+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 57,
-     "cards": 57,
+     "anchors": 53,
+     "cards": 53,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 56
+     "events": 52
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 57,
-     "cards": 57,
+     "anchors": 53,
+     "cards": 53,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 56
+     "events": 52
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
@@ -104,13 +104,13 @@
      "events": 2
     }
    ],
-   "count": 133,
-   "seconds": 33.0,
+   "count": 129,
+   "seconds": 31.2,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2027-06-19",
-   "sold_out": 19,
+   "sold_out": 18,
    "with_image": 0
   },
   "kammerspiele": {
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 348,
-     "cards": 348,
+     "anchors": 344,
+     "cards": 344,
      "no_date": 6,
      "no_time": 38,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 304
+     "events": 300
     }
    ],
-   "count": 152,
-   "seconds": 12.8,
+   "count": 150,
+   "seconds": 11.9,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2027-12-15",
-   "sold_out": 5,
+   "sold_out": 6,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,9 +165,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 128,
-     "cards": 127,
-     "no_date": 125,
+     "anchors": 127,
+     "cards": 126,
+     "no_date": 124,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -175,10 +175,10 @@
     }
    ],
    "count": 2,
-   "seconds": 9.3,
+   "seconds": 8.6,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2026-12-10",
    "sold_out": 0,
    "with_image": 0
@@ -217,7 +217,7 @@
     {
      "url": "https://www.deutsches-theater.de/drei-haselnuesse-fuer-aschenbroedel/",
      "mode": "range+weekly",
-     "dates": 7
+     "dates": 6
     },
     {
      "url": "https://www.deutsches-theater.de/oehle-jahre-wieder/",
@@ -549,14 +549,14 @@
      "dates": 12
     }
    ],
-   "count": 208,
-   "seconds": 389.3,
+   "count": 207,
+   "seconds": 366.9,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2027-05-08",
    "sold_out": 0,
-   "with_image": 208
+   "with_image": 207
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -585,10 +585,10 @@
     }
    ],
    "count": 24,
-   "seconds": 8.8,
+   "seconds": 8.1,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2026-12-27",
    "sold_out": 0,
    "with_image": 24
@@ -613,7 +613,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.6,
+   "seconds": 2.5,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -643,34 +643,34 @@
     {
      "url": "https://www.museum-lichtspiele.de/programm?filter=all",
      "context": null,
-     "film_links": 56,
-     "blocks": 28,
-     "screenings": 286,
+     "film_links": 54,
+     "blocks": 27,
+     "screenings": 256,
      "undated_times": 0,
-     "events": 286
+     "events": 256
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 19,
-     "blocks": 18,
+     "film_links": 13,
+     "blocks": 12,
      "screenings": 6,
-     "undated_times": 4,
+     "undated_times": 0,
      "events": 6
     },
     {
      "json_payloads": 4,
-     "json_events": 143
+     "json_events": 128
     }
    ],
-   "count": 200,
-   "seconds": 17.0,
+   "count": 171,
+   "seconds": 16.3,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2027-01-09",
    "sold_out": 0,
-   "with_image": 200
+   "with_image": 171
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -687,27 +687,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-09&tab=daily&sessionsExpanded=&film=wild-horse-nine",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-10&tab=daily&sessionsExpanded=&film=der-festlander",
      "context": null,
-     "film_links": 22,
-     "blocks": 12,
-     "screenings": 5,
+     "film_links": 7,
+     "blocks": 7,
+     "screenings": 2,
      "undated_times": 0,
-     "events": 5
+     "events": 2
     },
     {
-     "json_payloads": 14,
-     "json_events": 245
+     "json_payloads": 10,
+     "json_events": 195
     }
    ],
-   "count": 157,
-   "seconds": 8.5,
+   "count": 134,
+   "seconds": 7.4,
    "ok": true,
-   "last_success": "2026-12-09T18:52+01:00",
-   "first": "2026-12-09",
+   "last_success": "2026-12-10T20:33+01:00",
+   "first": "2026-12-10",
    "last": "2027-02-04",
    "sold_out": 0,
-   "with_image": 94
+   "with_image": 62
   }
  }
 }
