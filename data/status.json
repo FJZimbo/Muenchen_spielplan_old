@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:54:22+00:00",
+ "generated_at": "2026-12-12T19:39:38+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 49,
-     "cards": 49,
+     "anchors": 47,
+     "cards": 47,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 48
+     "events": 46
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 49,
-     "cards": 49,
+     "anchors": 47,
+     "cards": 47,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 48
+     "events": 46
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
@@ -104,10 +104,10 @@
      "events": 2
     }
    ],
-   "count": 125,
-   "seconds": 33.4,
+   "count": 123,
+   "seconds": 32.7,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
+   "last_success": "2026-12-12T20:31+01:00",
    "first": "2026-12-12",
    "last": "2027-06-19",
    "sold_out": 15,
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 338,
-     "cards": 338,
-     "no_date": 6,
+     "anchors": 332,
+     "cards": 332,
+     "no_date": 8,
      "no_time": 38,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 294
+     "events": 286
     }
    ],
-   "count": 147,
-   "seconds": 11.2,
+   "count": 143,
+   "seconds": 12.3,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
-   "first": "2026-12-11",
+   "last_success": "2026-12-12T20:31+01:00",
+   "first": "2026-12-12",
    "last": "2027-12-15",
-   "sold_out": 6,
+   "sold_out": 8,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,9 +165,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 125,
-     "cards": 124,
-     "no_date": 122,
+     "anchors": 124,
+     "cards": 123,
+     "no_date": 121,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -175,10 +175,10 @@
     }
    ],
    "count": 2,
-   "seconds": 8.3,
+   "seconds": 9.3,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
-   "first": "2026-12-11",
+   "last_success": "2026-12-12T20:31+01:00",
+   "first": "2026-12-12",
    "last": "2026-12-12",
    "sold_out": 0,
    "with_image": 0
@@ -217,7 +217,7 @@
     {
      "url": "https://www.deutsches-theater.de/drei-haselnuesse-fuer-aschenbroedel/",
      "mode": "range+weekly",
-     "dates": 5
+     "dates": 4
     },
     {
      "url": "https://www.deutsches-theater.de/variete-burlesque/",
@@ -549,14 +549,14 @@
      "dates": 12
     }
    ],
-   "count": 206,
-   "seconds": 355.5,
+   "count": 205,
+   "seconds": 389.9,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
-   "first": "2026-12-11",
+   "last_success": "2026-12-12T20:31+01:00",
+   "first": "2026-12-12",
    "last": "2027-05-08",
    "sold_out": 0,
-   "with_image": 206
+   "with_image": 205
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -585,9 +585,9 @@
     }
    ],
    "count": 24,
-   "seconds": 8.0,
+   "seconds": 8.9,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
+   "last_success": "2026-12-12T20:31+01:00",
    "first": "2026-12-12",
    "last": "2026-12-30",
    "sold_out": 0,
@@ -613,7 +613,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.6,
+   "seconds": 2.5,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -645,9 +645,9 @@
      "context": null,
      "film_links": 54,
      "blocks": 27,
-     "screenings": 228,
+     "screenings": 190,
      "undated_times": 0,
-     "events": 228
+     "events": 190
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
@@ -660,17 +660,17 @@
     },
     {
      "json_payloads": 4,
-     "json_events": 114
+     "json_events": 95
     }
    ],
-   "count": 156,
-   "seconds": 16.1,
+   "count": 137,
+   "seconds": 16.5,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
-   "first": "2026-12-11",
+   "last_success": "2026-12-12T20:31+01:00",
+   "first": "2026-12-12",
    "last": "2027-01-09",
    "sold_out": 0,
-   "with_image": 156
+   "with_image": 137
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -687,27 +687,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-12&tab=daily&sessionsExpanded=&film=der-festlander",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-12&tab=daily&sessionsExpanded=&film=la-bola-negra",
      "context": null,
-     "film_links": 34,
-     "blocks": 16,
-     "screenings": 13,
-     "undated_times": 3,
-     "events": 13
+     "film_links": 13,
+     "blocks": 9,
+     "screenings": 2,
+     "undated_times": 0,
+     "events": 2
     },
     {
-     "json_payloads": 14,
-     "json_events": 185
+     "json_payloads": 12,
+     "json_events": 153
     }
    ],
-   "count": 124,
-   "seconds": 7.2,
+   "count": 102,
+   "seconds": 7.8,
    "ok": true,
-   "last_success": "2026-12-11T21:46+01:00",
+   "last_success": "2026-12-12T20:31+01:00",
    "first": "2026-12-12",
    "last": "2027-02-04",
    "sold_out": 0,
-   "with_image": 75
+   "with_image": 52
   }
  }
 }
