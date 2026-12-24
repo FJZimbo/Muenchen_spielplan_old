@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T11:32:44+00:00",
+ "generated_at": "2026-12-24T11:33:41+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,35 +18,35 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 14,
-     "cards": 14,
+     "anchors": 13,
+     "cards": 13,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 14
+     "events": 13
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 14,
-     "cards": 14,
+     "anchors": 13,
+     "cards": 13,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 14
+     "events": 13
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
      "context": null,
-     "anchors": 69,
-     "cards": 69,
+     "anchors": 70,
+     "cards": 70,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 68
+     "events": 69
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-02&cHash=595215ecf37aa18902a3cc3217795c09",
@@ -105,12 +105,12 @@
     }
    ],
    "count": 144,
-   "seconds": 31.4,
+   "seconds": 30.4,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-25",
    "last": "2027-06-19",
-   "sold_out": 14,
+   "sold_out": 18,
    "with_image": 0
   },
   "kammerspiele": {
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 346,
-     "cards": 346,
+     "anchors": 342,
+     "cards": 342,
      "no_date": 2,
      "no_time": 34,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 310
+     "events": 306
     }
    ],
-   "count": 148,
-   "seconds": 12.7,
+   "count": 146,
+   "seconds": 11.2,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-25",
    "last": "2027-12-15",
-   "sold_out": 7,
+   "sold_out": 8,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,9 +165,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 131,
-     "cards": 130,
-     "no_date": 128,
+     "anchors": 132,
+     "cards": 131,
+     "no_date": 129,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -175,9 +175,9 @@
     }
    ],
    "count": 2,
-   "seconds": 8.9,
+   "seconds": 8.4,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
+   "last_success": "2026-12-24T12:25+01:00",
    "first": "2026-12-25",
    "last": "2026-12-26",
    "sold_out": 0,
@@ -217,12 +217,12 @@
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 7
+     "dates": 6
     },
     {
      "url": "https://www.deutsches-theater.de/brandner-kaspar-das-musical/",
      "mode": "dates",
-     "dates": 15
+     "dates": 14
     },
     {
      "url": "https://www.deutsches-theater.de/falco-meets-amadeus/",
@@ -546,7 +546,7 @@
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 7
+     "dates": 6
     },
     {
      "url": "https://www.deutsches-theater.de/cinderella-das-musical-wo-drueckt-der-schuh/",
@@ -564,14 +564,14 @@
      "dates": 2
     }
    ],
-   "count": 195,
-   "seconds": 389.0,
+   "count": 193,
+   "seconds": 423.1,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-24",
    "last": "2027-05-09",
    "sold_out": 0,
-   "with_image": 195
+   "with_image": 193
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -590,23 +590,23 @@
     {
      "url": "https://www.gasteig.de/veranstaltungen/?room=isarphilharmonie",
      "context": null,
-     "anchors": 24,
-     "cards": 24,
+     "anchors": 72,
+     "cards": 72,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "gasteig\\.de/veranstaltungen/([a-z0-9][a-z0-9-]*)/?$",
-     "events": 24
+     "events": 72
     }
    ],
-   "count": 24,
-   "seconds": 8.8,
+   "count": 72,
+   "seconds": 10.1,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
-   "last": "2027-01-09",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-24",
+   "last": "2027-03-06",
    "sold_out": 0,
-   "with_image": 24
+   "with_image": 71
   },
   "bayerische-staatsoper": {
    "name": "Bayerische Staatsoper",
@@ -628,7 +628,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.3,
+   "seconds": 2.4,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -660,32 +660,32 @@
      "context": null,
      "film_links": 52,
      "blocks": 26,
-     "screenings": 288,
+     "screenings": 262,
      "undated_times": 0,
-     "events": 288
+     "events": 262
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 24,
-     "blocks": 23,
+     "film_links": 14,
+     "blocks": 13,
      "screenings": 5,
-     "undated_times": 11,
+     "undated_times": 0,
      "events": 5
     },
     {
      "json_payloads": 4,
-     "json_events": 144
+     "json_events": 131
     }
    ],
-   "count": 191,
-   "seconds": 16.7,
+   "count": 174,
+   "seconds": 16.4,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-25",
    "last": "2027-03-27",
    "sold_out": 0,
-   "with_image": 191
+   "with_image": 174
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -702,27 +702,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-23&tab=daily&sessionsExpanded=&film=lieblingsmenschen",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-25&tab=daily&sessionsExpanded=&film=dune-part-three",
      "context": null,
-     "film_links": 34,
-     "blocks": 16,
-     "screenings": 11,
-     "undated_times": 3,
-     "events": 11
+     "film_links": 27,
+     "blocks": 13,
+     "screenings": 12,
+     "undated_times": 1,
+     "events": 12
     },
     {
-     "json_payloads": 9,
-     "json_events": 219
+     "json_payloads": 6,
+     "json_events": 179
     }
    ],
-   "count": 151,
-   "seconds": 8.8,
+   "count": 126,
+   "seconds": 10.0,
    "ok": true,
-   "last_success": "2026-12-23T12:24+01:00",
-   "first": "2026-12-23",
+   "last_success": "2026-12-24T12:25+01:00",
+   "first": "2026-12-25",
    "last": "2027-02-16",
    "sold_out": 0,
-   "with_image": 84
+   "with_image": 55
   }
  }
 }

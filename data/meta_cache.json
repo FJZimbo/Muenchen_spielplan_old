@@ -6082,5 +6082,41 @@
 "https://www.muenchner-kammerspiele.de/de/programm/56371-zukunftsmusik": {
 "image": "https://www.muenchner-kammerspiele.de/images/Sportfreunde_Stiller_Foto_Sebastian_Madej_Zu_Header.jpg?w=2000",
 "description": "Zukunftsmusik // Ein Abend mit Florence Gaub &amp; Sportfreunde Stiller // Schauspielhaus // Wir besprechen die Gegenwart und blicken in die Zukunft. Zukunftsmusik nennt man das, was noch weit weg ist. An diesem Abend ist sie ziemlich nah: Florence Gaub und Sportfreunde Stiller sprechen über die aktuelle Lage, über potentielle Zukunftszenarien und darüber, wie man startet und es schafft, optimisti"
+},
+"https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/dune-part-three.json?id=dune-part-three": {
+"image": "https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/dune-part-three.json?id=dune-part-three",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/la-bola-negra.json?id=la-bola-negra": {
+"image": "https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/la-bola-negra.json?id=la-bola-negra",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/nur-getraumt.json?id=nur-getraumt": {
+"image": "https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/nur-getraumt.json?id=nur-getraumt",
+"description": null
+},
+"https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/wild-horse-nine.json?id=wild-horse-nine": {
+"image": "https://www.city-kinos.de/_next/data/ghISx9oe-g35XswKJowE3/de/filme/wild-horse-nine.json?id=wild-horse-nine",
+"description": null
+},
+"https://www.city-kinos.de/filme/comedie-francaise": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/attwzAnQrvuZqYihW/128a5c4b41ead420862d1ab25c60b44f/Com%C3%A9die_Fran%C3%A7aise",
+"description": "Rasante Ensemblekomödie über das weltberühmte Pariser Theater"
+},
+"https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-25&tab=daily&sessionsExpanded=&film=dune-part-three": {
+"image": "https://images.ctfassets.net/4mws6uyas4ta/SZfkHAvlTKBr0uwUtYdj6/24decd92e6067e9391203008245cd0c5/Open_Graph_Images_2.jpg",
+"description": "Finde Spielzeiten und Tickets für alle Filme, Specials und Highlights im Programm der City Kinos München."
+},
+"https://www.gasteig.de/veranstaltungen/konzert-des-brso-bruckner-2/": {
+"image": "https://www.gasteig.de/imgs/16-9-franz-welser-moest-dirigent.jpg",
+"description": "Gegeben wird Anton Bruckners 8. Symphonie."
+},
+"https://www.gasteig.de/veranstaltungen/konzert-des-brso-bruckner/": {
+"image": "https://www.gasteig.de/imgs/16-9-franz-welser-moest-dirigent.jpg",
+"description": "Gegeben wird Anton Bruckners 8. Symphonie."
+},
+"https://www.gasteig.de/veranstaltungen/schnittke-bruckner/": {
+"image": "https://www.gasteig.de/imgs/2023-12-3031-Pablo-Heras-Casado-credit-Javier-Salas-Harmonia-Mundi-e1683554902323-1366x1014.jpg",
+"description": "Pablo Heras-Casado und Alexander Melnikov widmen sich in diesem Programm der ebenso überraschenden wie faszinierenden Nähe zwischen Schnittke und Bruckner."
 }
 }
