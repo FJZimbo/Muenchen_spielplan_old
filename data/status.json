@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:33:41+00:00",
+ "generated_at": "2026-12-25T11:37:11+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -105,12 +105,12 @@
     }
    ],
    "count": 144,
-   "seconds": 30.4,
+   "seconds": 31.7,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
+   "last_success": "2026-12-25T12:28+01:00",
    "first": "2026-12-25",
    "last": "2027-06-19",
-   "sold_out": 18,
+   "sold_out": 22,
    "with_image": 0
   },
   "kammerspiele": {
@@ -140,9 +140,9 @@
     }
    ],
    "count": 146,
-   "seconds": 11.2,
+   "seconds": 11.1,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
+   "last_success": "2026-12-25T12:28+01:00",
    "first": "2026-12-25",
    "last": "2027-12-15",
    "sold_out": 8,
@@ -175,9 +175,9 @@
     }
    ],
    "count": 2,
-   "seconds": 8.4,
+   "seconds": 8.5,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
+   "last_success": "2026-12-25T12:28+01:00",
    "first": "2026-12-25",
    "last": "2026-12-26",
    "sold_out": 0,
@@ -212,12 +212,12 @@
     },
     {
      "url": "https://www.deutsches-theater.de/programm/",
-     "show_links": 122
+     "show_links": 121
     },
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 6
+     "dates": 5
     },
     {
      "url": "https://www.deutsches-theater.de/brandner-kaspar-das-musical/",
@@ -530,6 +530,11 @@
      "dates": 1
     },
     {
+     "url": "https://www.deutsches-theater.de/sebastian-fitzek-die-einladung/",
+     "mode": "range+weekly",
+     "dates": 16
+    },
+    {
      "url": "https://www.deutsches-theater.de/",
      "context": null,
      "events": 0
@@ -546,7 +551,7 @@
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 6
+     "dates": 5
     },
     {
      "url": "https://www.deutsches-theater.de/cinderella-das-musical-wo-drueckt-der-schuh/",
@@ -564,14 +569,14 @@
      "dates": 2
     }
    ],
-   "count": 193,
-   "seconds": 423.1,
+   "count": 208,
+   "seconds": 413.8,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
-   "first": "2026-12-24",
-   "last": "2027-05-09",
+   "last_success": "2026-12-25T12:28+01:00",
+   "first": "2026-12-25",
+   "last": "2027-05-23",
    "sold_out": 0,
-   "with_image": 193
+   "with_image": 208
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -590,23 +595,23 @@
     {
      "url": "https://www.gasteig.de/veranstaltungen/?room=isarphilharmonie",
      "context": null,
-     "anchors": 72,
-     "cards": 72,
+     "anchors": 24,
+     "cards": 24,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "gasteig\\.de/veranstaltungen/([a-z0-9][a-z0-9-]*)/?$",
-     "events": 72
+     "events": 24
     }
    ],
-   "count": 72,
-   "seconds": 10.1,
+   "count": 24,
+   "seconds": 8.4,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
-   "first": "2026-12-24",
-   "last": "2027-03-06",
+   "last_success": "2026-12-25T12:28+01:00",
+   "first": "2026-12-25",
+   "last": "2027-01-12",
    "sold_out": 0,
-   "with_image": 71
+   "with_image": 24
   },
   "bayerische-staatsoper": {
    "name": "Bayerische Staatsoper",
@@ -628,7 +633,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.4,
+   "seconds": 2.5,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -667,10 +672,10 @@
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 14,
-     "blocks": 13,
+     "film_links": 23,
+     "blocks": 22,
      "screenings": 5,
-     "undated_times": 0,
+     "undated_times": 12,
      "events": 5
     },
     {
@@ -679,9 +684,9 @@
     }
    ],
    "count": 174,
-   "seconds": 16.4,
+   "seconds": 21.6,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
+   "last_success": "2026-12-25T12:28+01:00",
    "first": "2026-12-25",
    "last": "2027-03-27",
    "sold_out": 0,
@@ -711,18 +716,18 @@
      "events": 12
     },
     {
-     "json_payloads": 6,
-     "json_events": 179
+     "json_payloads": 11,
+     "json_events": 200
     }
    ],
-   "count": 126,
-   "seconds": 10.0,
+   "count": 129,
+   "seconds": 12.3,
    "ok": true,
-   "last_success": "2026-12-24T12:25+01:00",
+   "last_success": "2026-12-25T12:28+01:00",
    "first": "2026-12-25",
    "last": "2027-02-16",
    "sold_out": 0,
-   "with_image": 55
+   "with_image": 71
   }
  }
 }
