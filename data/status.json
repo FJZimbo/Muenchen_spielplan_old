@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:37:11+00:00",
+ "generated_at": "2026-12-26T11:03:05+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 13,
-     "cards": 13,
+     "anchors": 11,
+     "cards": 11,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 13
+     "events": 11
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2026-12&cHash=978a8caafa88da6426c2d6904eb0119c",
      "context": null,
-     "anchors": 13,
-     "cards": 13,
+     "anchors": 11,
+     "cards": 11,
      "no_date": 0,
      "no_time": 0,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 13
+     "events": 11
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
@@ -104,13 +104,13 @@
      "events": 2
     }
    ],
-   "count": 144,
-   "seconds": 31.7,
+   "count": 142,
+   "seconds": 29.8,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2027-06-19",
-   "sold_out": 22,
+   "sold_out": 23,
    "with_image": 0
   },
   "kammerspiele": {
@@ -130,22 +130,22 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 342,
-     "cards": 342,
+     "anchors": 338,
+     "cards": 338,
      "no_date": 2,
      "no_time": 34,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 306
+     "events": 302
     }
    ],
-   "count": 146,
-   "seconds": 11.1,
+   "count": 144,
+   "seconds": 11.2,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2027-12-15",
-   "sold_out": 8,
+   "sold_out": 7,
    "with_image": 0
   },
   "volkstheater": {
@@ -165,9 +165,9 @@
     {
      "url": "https://www.muenchner-volkstheater.de/programm/spielplan",
      "context": null,
-     "anchors": 132,
-     "cards": 131,
-     "no_date": 129,
+     "anchors": 131,
+     "cards": 130,
+     "no_date": 128,
      "no_time": 0,
      "no_title": 0,
      "pattern": "muenchner-volkstheater\\.de/programm/(?!spielplan)([a-z0-9-]+/[a-z0-9-]+)/?$",
@@ -175,10 +175,10 @@
     }
    ],
    "count": 2,
-   "seconds": 8.5,
+   "seconds": 8.3,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2026-12-26",
    "sold_out": 0,
    "with_image": 0
@@ -217,12 +217,12 @@
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 5
+     "dates": 4
     },
     {
      "url": "https://www.deutsches-theater.de/brandner-kaspar-das-musical/",
      "mode": "dates",
-     "dates": 14
+     "dates": 13
     },
     {
      "url": "https://www.deutsches-theater.de/falco-meets-amadeus/",
@@ -551,7 +551,7 @@
     {
      "url": "https://www.deutsches-theater.de/die-paepstin-das-musical/",
      "mode": "range+weekly",
-     "dates": 5
+     "dates": 4
     },
     {
      "url": "https://www.deutsches-theater.de/cinderella-das-musical-wo-drueckt-der-schuh/",
@@ -569,14 +569,14 @@
      "dates": 2
     }
    ],
-   "count": 208,
-   "seconds": 413.8,
+   "count": 206,
+   "seconds": 357.7,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2027-05-23",
    "sold_out": 0,
-   "with_image": 208
+   "with_image": 206
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -605,11 +605,11 @@
     }
    ],
    "count": 24,
-   "seconds": 8.4,
+   "seconds": 8.0,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
-   "last": "2027-01-12",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
+   "last": "2027-01-14",
    "sold_out": 0,
    "with_image": 24
   },
@@ -633,7 +633,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.5,
+   "seconds": 2.4,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -665,32 +665,32 @@
      "context": null,
      "film_links": 52,
      "blocks": 26,
-     "screenings": 262,
+     "screenings": 236,
      "undated_times": 0,
-     "events": 262
+     "events": 236
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 23,
-     "blocks": 22,
+     "film_links": 30,
+     "blocks": 29,
      "screenings": 5,
-     "undated_times": 12,
+     "undated_times": 17,
      "events": 5
     },
     {
      "json_payloads": 4,
-     "json_events": 131
+     "json_events": 118
     }
    ],
-   "count": 174,
-   "seconds": 21.6,
+   "count": 156,
+   "seconds": 16.2,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2027-03-27",
    "sold_out": 0,
-   "with_image": 174
+   "with_image": 156
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -707,24 +707,24 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-25&tab=daily&sessionsExpanded=&film=dune-part-three",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2026-12-26&tab=daily&sessionsExpanded=&film=dune-part-three",
      "context": null,
-     "film_links": 27,
-     "blocks": 13,
-     "screenings": 12,
-     "undated_times": 1,
-     "events": 12
+     "film_links": 30,
+     "blocks": 14,
+     "screenings": 11,
+     "undated_times": 3,
+     "events": 11
     },
     {
-     "json_payloads": 11,
-     "json_events": 200
+     "json_payloads": 12,
+     "json_events": 195
     }
    ],
-   "count": 129,
-   "seconds": 12.3,
+   "count": 128,
+   "seconds": 9.0,
    "ok": true,
-   "last_success": "2026-12-25T12:28+01:00",
-   "first": "2026-12-25",
+   "last_success": "2026-12-26T11:55+01:00",
+   "first": "2026-12-26",
    "last": "2027-02-16",
    "sold_out": 0,
    "with_image": 71
