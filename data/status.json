@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:50:19+00:00",
+ "generated_at": "2027-01-02T11:30:12+00:00",
  "venues": {
   "residenztheater": {
    "name": "Residenztheater",
@@ -18,24 +18,24 @@
     {
      "url": "https://www.residenztheater.de/spielplan",
      "context": null,
-     "anchors": 71,
-     "cards": 71,
+     "anchors": 68,
+     "cards": 68,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 70
+     "events": 67
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-01&cHash=d4d95b4b795ca29d274008d1a803923b",
      "context": null,
-     "anchors": 71,
-     "cards": 71,
+     "anchors": 68,
+     "cards": 68,
      "no_date": 0,
      "no_time": 1,
      "no_title": 0,
      "pattern": "calendarics\\.ics\\?.*?activity(?:%5D|\\])?=(\\d+)",
-     "events": 70
+     "events": 67
     },
     {
      "url": "https://www.residenztheater.de/spielplan?month=2027-02&cHash=595215ecf37aa18902a3cc3217795c09",
@@ -93,11 +93,11 @@
      "events": 2
     }
    ],
-   "count": 135,
-   "seconds": 31.0,
+   "count": 132,
+   "seconds": 33.8,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
-   "first": "2027-01-01",
+   "last_success": "2027-01-02T12:22+01:00",
+   "first": "2027-01-02",
    "last": "2027-06-19",
    "sold_out": 22,
    "with_image": 0
@@ -119,19 +119,19 @@
     {
      "url": "https://www.muenchner-kammerspiele.de/de/programm/",
      "context": null,
-     "anchors": 324,
-     "cards": 324,
+     "anchors": 350,
+     "cards": 350,
      "no_date": 2,
      "no_time": 34,
      "no_title": 0,
      "pattern": "/programm/\\d+-[^/?#]+/(\\d+)\\.ics",
-     "events": 288
+     "events": 314
     }
    ],
-   "count": 134,
-   "seconds": 12.6,
+   "count": 148,
+   "seconds": 10.9,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
+   "last_success": "2027-01-02T12:22+01:00",
    "first": "2027-01-02",
    "last": "2027-10-20",
    "sold_out": 6,
@@ -164,9 +164,9 @@
     }
    ],
    "count": 2,
-   "seconds": 9.0,
+   "seconds": 7.4,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
+   "last_success": "2027-01-02T12:22+01:00",
    "first": "2027-01-02",
    "last": "2027-01-02",
    "sold_out": 0,
@@ -201,7 +201,7 @@
     },
     {
      "url": "https://www.deutsches-theater.de/programm/",
-     "show_links": 121
+     "show_links": 120
     },
     {
      "url": "https://www.deutsches-theater.de/brandner-kaspar-das-musical/",
@@ -211,12 +211,7 @@
     {
      "url": "https://www.deutsches-theater.de/falco-meets-amadeus/",
      "mode": "range+weekly",
-     "dates": 4
-    },
-    {
-     "url": "https://www.deutsches-theater.de/blechschaden-mit-bob-ross/",
-     "mode": "dates",
-     "dates": 1
+     "dates": 3
     },
     {
      "url": "https://www.deutsches-theater.de/cinderella-das-musical-wo-drueckt-der-schuh/",
@@ -524,6 +519,11 @@
      "dates": 5
     },
     {
+     "url": "https://www.deutsches-theater.de/dire-strats/",
+     "mode": "dates",
+     "dates": 1
+    },
+    {
      "url": "https://www.deutsches-theater.de/",
      "context": null,
      "events": 0
@@ -553,14 +553,14 @@
      "dates": 2
     }
    ],
-   "count": 198,
-   "seconds": 388.4,
+   "count": 197,
+   "seconds": 345.9,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
-   "first": "2027-01-01",
+   "last_success": "2027-01-02T12:22+01:00",
+   "first": "2027-01-02",
    "last": "2027-05-23",
    "sold_out": 0,
-   "with_image": 198
+   "with_image": 197
   },
   "isarphilharmonie": {
    "name": "Isarphilharmonie",
@@ -589,11 +589,11 @@
     }
    ],
    "count": 24,
-   "seconds": 9.0,
+   "seconds": 7.9,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
-   "first": "2027-01-01",
-   "last": "2027-01-23",
+   "last_success": "2027-01-02T12:22+01:00",
+   "first": "2027-01-02",
+   "last": "2027-01-24",
    "sold_out": 0,
    "with_image": 24
   },
@@ -617,7 +617,7 @@
     }
    ],
    "count": 0,
-   "seconds": 2.6,
+   "seconds": 2.3,
    "ok": false,
    "last_success": null,
    "kept_previous": 0
@@ -649,32 +649,32 @@
      "context": null,
      "film_links": 48,
      "blocks": 24,
-     "screenings": 264,
+     "screenings": 236,
      "undated_times": 0,
-     "events": 264
+     "events": 236
     },
     {
      "url": "https://www.museum-lichtspiele.de/",
      "context": null,
-     "film_links": 23,
-     "blocks": 23,
+     "film_links": 26,
+     "blocks": 26,
      "screenings": 4,
-     "undated_times": 11,
+     "undated_times": 15,
      "events": 4
     },
     {
      "json_payloads": 2,
-     "json_events": 132
+     "json_events": 118
     }
    ],
-   "count": 178,
-   "seconds": 16.5,
+   "count": 153,
+   "seconds": 15.0,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
-   "first": "2027-01-01",
+   "last_success": "2027-01-02T12:22+01:00",
+   "first": "2027-01-02",
    "last": "2027-03-27",
    "sold_out": 0,
-   "with_image": 178
+   "with_image": 153
   },
   "city-kino-atelier": {
    "name": "City Kinos & Atelier",
@@ -691,27 +691,27 @@
    "errors": [],
    "stats": [
     {
-     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2027-01-01&tab=daily&sessionsExpanded=&film=coward",
+     "url": "https://www.city-kinos.de/filme?sort=Popularity&date=2027-01-02&tab=daily&sessionsExpanded=&film=coward",
      "context": null,
-     "film_links": 32,
-     "blocks": 16,
-     "screenings": 14,
-     "undated_times": 0,
-     "events": 14
+     "film_links": 38,
+     "blocks": 18,
+     "screenings": 9,
+     "undated_times": 7,
+     "events": 9
     },
     {
      "json_payloads": 11,
-     "json_events": 220
+     "json_events": 211
     }
    ],
    "count": 148,
-   "seconds": 8.6,
+   "seconds": 7.0,
    "ok": true,
-   "last_success": "2027-01-01T13:42+01:00",
-   "first": "2027-01-01",
+   "last_success": "2027-01-02T12:22+01:00",
+   "first": "2027-01-02",
    "last": "2027-02-16",
    "sold_out": 0,
-   "with_image": 81
+   "with_image": 75
   }
  }
 }
